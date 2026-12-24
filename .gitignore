@@ -1,0 +1,6 @@
+LeveRAM.exe
+*.old
+*.cfg
+*.zip
+.claude/
+versoes-antigas/
